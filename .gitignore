@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+tmp/
+temp/
+temporary/
+*.tmp
+*.temp
+*_temp.*
+*_temporary.*
+temp_*.*
+temporary_*.*
